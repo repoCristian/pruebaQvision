@@ -1,0 +1,269 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title>Screenshots</title>
+
+<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+<link rel="apple-touch-icon" sizes="57x57" href="apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192"  href="android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="bootstrap-icons/bootstrap-icons.css">
+<!-- JQuery -->
+<script type="text/javascript" src="scripts/jquery-1.11.1.min.js"></script><!-- Required Stylesheets -->
+<link href="bootstrap-treeview/dist/bootstrap-treeview.min.css" rel="stylesheet">
+
+<!-- Required Javascript -->
+<script src="bootstrap-treeview/dist/bootstrap-treeview.min.js"></script><!-- DataTables -->
+<link type="text/css" href="datatables/1.13.1/datatables.min.css" rel="stylesheet" />
+<script type="text/javascript" src="datatables/1.13.1/datatables.min.js"></script>
+<script type="text/javascript" src="datatables/1.13.1/time-elapsed-dhms.js"></script>
+
+<link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<script src="bootstrap/js/bootstrap.min.js"></script>
+
+
+<script>
+    jQuery.fn.dataTable.ext.type.order['time-elapsed-dhms-pre'] = function(data) {
+
+        var matches = data.match(/^(\d+(?:\.\d+)?)\s*([a-z]+)/i);
+        var multipliers = {
+            ms: 1,
+            s: 1000,
+            m: 60000,
+            h: 3600000,
+            d: 86400000
+        };
+
+        if (matches) {
+            var multiplier = multipliers[matches[2].toLowerCase()];
+            return parseFloat(matches[1]) * multiplier;
+        } else {
+            return -1;
+        };
+    };
+</script>
+<link rel="stylesheet" href="css/core.css"/>
+<link rel="stylesheet" href="css/link.css"/>
+<link type="text/css" media="screen" href="css/screen.css" rel="Stylesheet"/>
+<!--CHART.JS-->
+<script src="chartjs/chart.js"></script>
+<script src="chartjs/chartjs-plugin-datalabels@2.0.0"></script>
+<script src="chartjs/patternomaly.min.js"></script>
+<script>
+    // Register the plugin to all charts:
+    Chart.register(ChartDataLabels);
+</script>
+<!-- Nivo Slider -->
+<link rel="stylesheet" href="nivo-slider/3.2/nivo-slider.css" type="text/css" media="screen" />
+<link rel="stylesheet" href="nivo-slider/3.2/themes/default/default.css" type="text/css" media="screen" />
+<script src="nivo-slider/3.2/jquery.nivo.slider.pack.js" type="text/javascript"></script>
+
+    <script type="text/javascript">
+
+        function getUrlVars() {
+            var vars = {};
+            var parts = window.location.href.replace(/[?&]+([^=&]+)=([^&]*)/gi, function (m, key, value) {
+                vars[key] = value;
+            });
+            return vars;
+        }
+
+        var screenshotIndex = getUrlVars()["screenshot"];
+
+        $(window).load(function () {
+            $('#slider').nivoSlider({
+                startSlide: screenshotIndex,
+                effect: 'fade',
+                animSpeed: 200,
+                manualAdvance: true
+            });
+        });
+
+        $(window).keydown(function(e) {
+            switch(e.which) {
+                case 37:
+                    $('a.nivo-prevNav').click();
+                    break;
+                case 39:
+                    $('a.nivo-nextNav').click();
+                    break;
+            }
+        });
+    </script>
+
+</head>
+
+<body>
+<div id="topheader">
+    <div id="topbanner">
+        <div id="logo"><a href="index.html"><img src="images/serenity-logo.png" border="0"/></a></div>
+        <div id="projectname-banner" style="float:right">
+            <span class="projectname">
+                <span class="projecttitle">Serenity BDD Report</span>
+                <span class="projectsubtitle"></span>
+            </span>
+        </div>
+    </div>
+</div>
+
+<div class="middlecontent">
+    <div id="contenttop">
+        <div class="middlebg">
+            <span class="breadcrumbs">
+                <a href="index.html">Home</a>
+                > <span class="truncate-40"><a
+                    href="22870862fae09464dc6a7ec1a08b263b6a6722a9a99492d383ccbd00912e2a90.html">Modificacion De Datos</a></span>
+                > <span class="truncate-60"><a
+                    href="a5a1a8532d53046d64ee655f9d32b6681e8b721e8012da39c6a3d79733b05fd6.html"> </a></span>
+                > Screenshots
+            </span>
+        </div>
+        <div class="rightbg"></div>
+    </div>
+
+    <div class="clr"></div>
+
+    <!--/* starts second table*/-->
+<div>
+    <ul class="nav nav-tabs" role="tablist">
+        <li class="active">
+            <a href="#"><i class="bi bi-journal-check"></i> Overall Test Results</a>
+        </li>
+        <li >
+            <a href="capabilities.html"><i class="bi bi-journal-text"></i> Requirements</a>
+        </li>
+        <li >
+            <a href="576946480b52ad056d6f5bddf874399c83582ecf90963cc074a14c70580e7d9f.html"><i class="bi bi-chat-text"></i> Features</a>
+        </li>
+    </ul>
+    <span class="date-and-time"><a href="build-info.html"><i class="bi bi-info-circle"></i></a> Report generated 09-04-2026 19:40</span>
+    <br style="clear:left"/>
+</div>
+
+    <div class="clr"></div>
+
+
+    <div id="contentbody">
+        <div class="titlebar">
+            <div class="story-title">
+                <table class="outcome-header">
+                    <tr>
+                        <td>
+                            <div>
+                                <h3 class="discreet-story-header">
+                                    <i class="fs-2 bi bi-chat-left-quote large-icon"></i>
+                                    <span class="story-header-title">Modificacion De Datos </span>
+                                    <span class="badge tag-badge" style="">Feature</span>
+                                </h3>
+
+                                <div class="discreet-requirement-narrative-title">
+                                
+                                </div>
+                            </div>
+
+                            <div class="requirementNarrative">Background: Autenticación de usuario
+                                    <p></p>
+                            </div>
+                        </td>
+                        <td valign="top" align="right">
+                            <p class="tag">
+                                <span class="badge tag-badge" style="background:default;"
+                                    <i class="bi bi-tag-fill"></i>&nbsp;<a class="tagLink" style="background:default;" href="d8ac41ce76d521e302b6f579ede64215942646915cbdbdb04b636dacdb65cdcb.html">Cinturones
+                                    (tag)</a>
+                                </span>
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="story-title">
+                <table class="outcome-header">
+                    <tr>
+                        <td colspan="2" class="test-title-bar">
+                            <span class="outcome-icon"><a href='##beforetable'><i class='bi bi-check-circle-fill success-icon fa-2x' title='SUCCESS'></i></a></span>
+                            <span class="test-case-title">
+                                <span class="success-color">
+                                    <span class="related-issue-title"></span>
+                                </span>
+                            </span>
+
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="clr"></div>
+
+
+    <div id="beforetable"></div>
+    <div id="contenttilttle">
+        <div class="slider-wrapper theme-default">
+            <div id="slider">
+                <img src="dad8444bb324618bfc20b0326aada98c82e318ec64e9afe4db225b19624d9c0d.png" title=" Dado que el usuario se encuentra en el sitio de bonbonite" width="1920"/>
+                <img src="dad8444bb324618bfc20b0326aada98c82e318ec64e9afe4db225b19624d9c0d.png" title=" User abrir url 00" width="1920"/>
+                <img src="dad8444bb324618bfc20b0326aada98c82e318ec64e9afe4db225b19624d9c0d.png" title=" User opens the browser at https://www.bon-bonite.com/" width="1920"/>
+                <img src="dad8444bb324618bfc20b0326aada98c82e318ec64e9afe4db225b19624d9c0d.png" title=" User abrir url 00 (completed)" width="1920"/>
+                <img src="dad8444bb324618bfc20b0326aada98c82e318ec64e9afe4db225b19624d9c0d.png" title=" Dado que el usuario se encuentra en el sitio de bonbonite (completed)" width="1920"/>
+                <img src="873ff381819eeb774c04485303982dfb3f96c3570d709ed80a2dd082b7d19ac9.png" title=" Cuando se dirige a cuenta he ingresa la cedula &quot;01234&quot; y la contrase&ntilde;a &quot;12345678&quot;" width="1920"/>
+                <img src="873ff381819eeb774c04485303982dfb3f96c3570d709ed80a2dd082b7d19ac9.png" title=" User realizar login" width="1920"/>
+                <img src="873ff381819eeb774c04485303982dfb3f96c3570d709ed80a2dd082b7d19ac9.png" title=" User clicks on selecciono la cuenta" width="1920"/>
+                <img src="873ff381819eeb774c04485303982dfb3f96c3570d709ed80a2dd082b7d19ac9.png" title=" User enters '01234' into input cedula" width="1920"/>
+                <img src="ce2a14b54f0a01c19ec843ca3c2c6a6e1843a78a6495376b9fc89aac4bb6d07b.png" title=" User enters '01234' into input cedula (completed)" width="1920"/>
+                <img src="ce2a14b54f0a01c19ec843ca3c2c6a6e1843a78a6495376b9fc89aac4bb6d07b.png" title=" User enters '12345678' into input contrase&ntilde;a" width="1920"/>
+                <img src="4565e3598becf549e96987ad2c31e49286b6eb4683bbbf5da4789c2c6fee39f8.png" title=" User enters '12345678' into input contrase&ntilde;a" width="1920"/>
+                <img src="840f19025d4f5ec6474970c1ea0674cd3e01c29b85c2a92fe6a770e471ecadce.png" title=" User enters '12345678' into input contrase&ntilde;a (completed)" width="1920"/>
+                <img src="840f19025d4f5ec6474970c1ea0674cd3e01c29b85c2a92fe6a770e471ecadce.png" title=" User clicks on bot&oacute;n iniciar sesion" width="1920"/>
+                <img src="b5bc27c43b941bc860b54c541bf4fbef6ac85209b74e27f18798be6a7dd16524.png" title=" User clicks on bot&oacute;n iniciar sesion" width="1920"/>
+                <img src="64b1544b164c70cb2a2bd67432ef29b44b819cb0fe08f9e9dcea0349e4c98276.png" title=" User clicks on bot&oacute;n iniciar sesion (completed)" width="1920"/>
+                <img src="64b1544b164c70cb2a2bd67432ef29b44b819cb0fe08f9e9dcea0349e4c98276.png" title=" User realizar login (completed)" width="1920"/>
+                <img src="64b1544b164c70cb2a2bd67432ef29b44b819cb0fe08f9e9dcea0349e4c98276.png" title=" Cuando se dirige a cuenta he ingresa la cedula &quot;01234&quot; y la contrase&ntilde;a &quot;12345678&quot; (completed)" width="1920"/>
+                <img src="64b1544b164c70cb2a2bd67432ef29b44b819cb0fe08f9e9dcea0349e4c98276.png" title=" Entonces deber&iacute;a ver el mensaje de bienvenida" width="1920"/>
+                <img src="64b1544b164c70cb2a2bd67432ef29b44b819cb0fe08f9e9dcea0349e4c98276.png" title=" Then pregunta registro 04 should be (true)" width="1920"/>
+                <img src="6fe1899c356a76942baa8c32cd3087158b9d2bd7c4366fb74f6bbae04d2aa440.png" title=" Dado que el usuario se dirige a la secci&oacute;n Cinturones" width="1920"/>
+                <img src="6fe1899c356a76942baa8c32cd3087158b9d2bd7c4366fb74f6bbae04d2aa440.png" title=" User cinturones" width="1920"/>
+                <img src="6fe1899c356a76942baa8c32cd3087158b9d2bd7c4366fb74f6bbae04d2aa440.png" title=" User clicks on bot&oacute;n cinturones" width="1920"/>
+                <img src="3d3aa05cfd04df773631e55b9cbfc040092fee0adb3c58adc7ceed8ca1a266dc.png" title=" User clicks on bot&oacute;n cinturones (completed)" width="1920"/>
+                <img src="3d3aa05cfd04df773631e55b9cbfc040092fee0adb3c58adc7ceed8ca1a266dc.png" title=" User cinturones (completed)" width="1920"/>
+                <img src="3d3aa05cfd04df773631e55b9cbfc040092fee0adb3c58adc7ceed8ca1a266dc.png" title=" Dado que el usuario se dirige a la secci&oacute;n Cinturones (completed)" width="1920"/>
+                <img src="c889b3a05c0c8cbe93d6071266077bd8e9d18cae9763170ab600b9ccee87ba8f.png" title=" Cuando filtra por precio menor a cincuenta mil" width="1920"/>
+                <img src="c889b3a05c0c8cbe93d6071266077bd8e9d18cae9763170ab600b9ccee87ba8f.png" title=" User filtrar cinturon" width="1920"/>
+                <img src="c889b3a05c0c8cbe93d6071266077bd8e9d18cae9763170ab600b9ccee87ba8f.png" title=" User clicks on bot&oacute;n filtro" width="1920"/>
+                <img src="c889b3a05c0c8cbe93d6071266077bd8e9d18cae9763170ab600b9ccee87ba8f.png" title=" User clicks on checkbox precio menos a 50mil" width="1920"/>
+                <img src="f719185c58156a4e93f4e7ba1d8580d8fd8848c72910f93fcdb8a00cc25ba6c3.png" title=" User clicks on checkbox precio menos a 50mil (completed)" width="1920"/>
+                <img src="f719185c58156a4e93f4e7ba1d8580d8fd8848c72910f93fcdb8a00cc25ba6c3.png" title=" User clicks on bot&oacute;n filtrar" width="1920"/>
+                <img src="788266319a4cd1f90f05ec2288da32881d95307da28a8de6ad6dc34098008cd9.png" title=" User clicks on bot&oacute;n filtrar" width="1920"/>
+                <img src="f5b16431a601d6b86f2e9a58727c3dc325cefbeec40ea8dbe5a93388e1276954.png" title=" User clicks on bot&oacute;n filtrar (completed)" width="1920"/>
+                <img src="f5b16431a601d6b86f2e9a58727c3dc325cefbeec40ea8dbe5a93388e1276954.png" title=" User filtrar cinturon (completed)" width="1920"/>
+                <img src="f5b16431a601d6b86f2e9a58727c3dc325cefbeec40ea8dbe5a93388e1276954.png" title=" Cuando filtra por precio menor a cincuenta mil (completed)" width="1920"/>
+                <img src="f5b16431a601d6b86f2e9a58727c3dc325cefbeec40ea8dbe5a93388e1276954.png" title=" Entonces el sistema debe mostrar que No se han encontrado productos que coincidan con tu selecci&oacute;n" width="1920"/>
+                <img src="f5b16431a601d6b86f2e9a58727c3dc325cefbeec40ea8dbe5a93388e1276954.png" title=" Then pregunta cinturon should be (true): <span class='success-color'>SUCCESS</span>" width="1920"/>
+            </div>
+        </div>
+
+
+    </div>
+</div>
+<div id="beforefooter"></div>
+<div id="bottomfooter">
+    <span class="version">Serenity BDD version 3.6.0</span>
+</div>
+</body>
+</html>

@@ -1,0 +1,6 @@
+"Story","Title","Result","Date","Stability","Duration (s)"
+"Agregar producto","agregar un zapato al carrito","SUCCESS","2026-04-09T12:00:47.0158932-05:00[America/Bogota]","0.0","103.04"
+"bono regalo","validar bono de regalo","SUCCESS","2026-04-09T19:16:28.4514123-05:00[America/Bogota]","0.0","97.83"
+"Autenticación de usuario",": Inicio de sesión exitoso con datos válidos","SUCCESS","2026-04-09T00:25:58.5143394-05:00[America/Bogota]","0.0","62.03"
+"Modificacion de datos",": actualizar informacion de la cuenta","SUCCESS","2026-04-09T11:17:33.9043492-05:00[America/Bogota]","0.0","86.89"
+"Registro","validar que registro exitoso","SUCCESS","2026-04-08T22:48:46.1305983-05:00[America/Bogota]","0.0","104.11"

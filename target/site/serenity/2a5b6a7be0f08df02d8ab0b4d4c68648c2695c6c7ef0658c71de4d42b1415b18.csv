@@ -1,0 +1,8 @@
+"Story","Title","Result","Date","Stability","Duration (s)"
+"add product to cart","checkout flow","ERROR","2026-04-08T11:05:18.6379654-05:00[America/Bogota]","0.0","0.58"
+"bono regalo","validar bono de regalo","PENDING","2026-04-09T12:32:06.8993232-05:00[America/Bogota]","0.0","0.67"
+"Autenticación de usuario",": Inicio de sesión exitoso con datos válidos","PENDING","2026-04-08T23:08:00.8661188-05:00[America/Bogota]","0.0","0.52"
+"validar canal de comunicacion y servicio al cliente","envio solicitud mediante modulo PQR","PENDING","2026-04-09T17:44:16.8550875-05:00[America/Bogota]","0.0","0.6"
+"validar canal de comunicacion y servicio al cliente","envio solicitud mediante modulo PQR","FAILURE","2026-04-09T18:33:23.8883766-05:00[America/Bogota]","0.0","128.94"
+"validar canal de comunicacion y servicio al cliente","envio solicitud mediante modulo PQR","FAILURE","2026-04-09T18:33:23.8883766-05:00[America/Bogota]","0.0","128.94"
+"Registro","validar que registro exitoso","PENDING","2026-04-08T20:59:32.9422697-05:00[America/Bogota]","0.0","0.52"
